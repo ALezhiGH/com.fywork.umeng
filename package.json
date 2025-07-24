@@ -1,10 +1,10 @@
 {
   "displayName": "Fywork Umeng",
   "name": "com.fywork.umeng",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "unity": "2022.1",
   "keywords": [
     "fywork"
   ],
-  "description": "\u5c01\u88c5Umeng SDK"
+  "description": "\u5c01\u88c5 Umeng SDK"
 }
